@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>真实幻想提示词剔除器</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2>真实幻想提示词剔除器</h2>
+    
+    <!-- 消息提示区域 -->
+    <div id="message" class="message"></div>
+    
+    <!-- 输入区域 -->
+    <div class="input-section">
+        <label for="input-text">输入文本：</label>
+        <textarea id="input-text" placeholder="请输入需要处理的文本..."></textarea>
+    </div>
+    
+    <!-- 按钮区域 -->
+    <div class="buttons">
+        <button id="process-btn">处理（自动复制）</button>
+        <button id="clear-btn" class="secondary">清空</button>
+    </div>
+    
+    <!-- 输出区域 -->
+    <div class="output-section">
+        <label for="output-text">处理结果：</label>
+        <textarea id="output-text" readonly placeholder="处理后的文本将显示在这里..."></textarea>
+    </div>
+    
+    <!-- 配置区域 -->
+    <div class="config-section">
+        <h3>配置选项</h3>
+        <div>
+            <label for="prefix-input">前缀文本：</label>
+            <input type="text" id="prefix-input" class="prefix-input" placeholder="输入前缀文本">
+        </div>
+        <div class="buttons">
+            <button id="save-config-btn" class="success">保存前缀</button>
+            <button id="reset-config-btn" class="secondary">重置前缀</button>
+        </div>
+    </div>
+    
+    <!-- 关键词设置区域 -->
+    <div class="keywords-section">
+        <h3>关键词设置</h3>
+        <div>
+            <label for="keywords-textarea">自定义关键词（每行一个）：</label>
+            <textarea id="keywords-textarea" rows="6" placeholder="每行输入一个关键词..."></textarea>
+        </div>
+        <div class="buttons">
+            <button id="save-keywords-btn" class="success">保存关键词</button>
+            <button id="reset-keywords-btn" class="secondary">重置默认关键词</button>
+        </div>
+    </div>
+    
+    <!-- 引入核心功能脚本 -->
+    <script src="js/main.js"></script>
+    <script src="js/popup.js"></script>
+</body>
+</html>
